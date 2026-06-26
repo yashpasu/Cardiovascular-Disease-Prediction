@@ -3,7 +3,7 @@
 
 A project developed to predict cardiovascular disease based on a labelled dataset
 
-The dataset was taken from Kaggle and includes an extensive 70000 records of patients for the models to work with to create predictions and determine probabilities. The models I used for this were Logistic Regression and Naive Bayes (both Gaussian and Bernoulli).
+The dataset was taken from Kaggle and includes an extensive 70000 records of patients for the models to work with to create predictions and determine probabilities. The models I used for this were Logistic Regression and Naive Bayes Classification (both Gaussian and Bernoulli).
 
 I have also conducted evaluations through:
 
